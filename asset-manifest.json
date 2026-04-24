@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.1580e4c2.css",
+    "main.js": "/portfolio/static/js/main.5a52147c.js",
+    "static/media/nandini.jpg": "/portfolio/static/media/nandini.be91737d1fbd1124b8c8.jpg",
+    "index.html": "/portfolio/index.html",
+    "main.1580e4c2.css.map": "/portfolio/static/css/main.1580e4c2.css.map",
+    "main.5a52147c.js.map": "/portfolio/static/js/main.5a52147c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1580e4c2.css",
+    "static/js/main.5a52147c.js"
+  ]
+}
